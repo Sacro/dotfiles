@@ -21,12 +21,12 @@
   stripComponents = 1
   refreshPeriod = "1h"
 
-{{ $powerlevel10kVersion := (gitHubLatestRelease "romkatv/powerlevel10k").TagName }}
-[".oh-my-zsh/custom/themes/powerlevel10k"]
-  type = "archive"
-  url = "https://github.com/romkatv/powerlevel10k/archive/{{ $powerlevel10kVersion }}.tar.gz"
-  exact = true
-  stripComponents = 1
-  refreshPeriod = "1h"
+# {{ $powerlevel10kVersion := (gitHubLatestRelease "romkatv/powerlevel10k").TagName }}
+# [".oh-my-zsh/custom/themes/powerlevel10k"]
+#   type = "archive"
+#   url = "https://github.com/romkatv/powerlevel10k/archive/{{ $powerlevel10kVersion }}.tar.gz"
+#   exact = true
+#   stripComponents = 1
+#   refreshPeriod = "1h"
 
 {{ end }}
