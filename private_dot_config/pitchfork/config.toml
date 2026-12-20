@@ -16,7 +16,7 @@ https = true
 sync_hosts = false
 
 [settings.supervisor]
-auto_start = false
+auto_start = false         # unneeded if mise managing the service
 file_watch_debounce = "1s"
 
 [settings.web]

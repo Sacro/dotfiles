@@ -10,7 +10,7 @@ builtin = "history-watch"
 
 [bootstrap.services.pitchfork]
 scope = "user"
-command = "/home/ben/.local/bin/mise exec -- pitchfork supervisior run --boot"
+command = "/home/ben/.local/bin/mise exec -- pitchfork supervisor run --boot"
 environment = { PITCHFORK_MISE_BIN = "/home/ben/.local/bin/mise" }
 working_directory = "~"
 requires_tools = true
@@ -57,11 +57,29 @@ global_auto = true
 auto_prune = true
 
 [tools]
+atuin = "latest"
 aube = { version = "latest", workflow = [
   "release-plz.yml@refs/heads/main",
   "release.yml@refs/heads/main",
 ] }
+cargo-binstall = "latest"
+chezmoi = "latest"
+dotnet = ["11", "10"]
+eza = "latest"
+flux2 = "latest"
 fnox = "latest"
+fzf = "latest"
+"github:apple/pkl-lsp" = "latest"
 hk = { version = "latest", workflow = "release.yml" }
+php = "latest"
 pitchfork = { version = "latest", workflow = "release.yml@refs/heads/main" }
+pkl = "latest"
+podman-tui = "latest"
+"pypi:glances" = "latest"
+ripgrep-all = "latest"
+rust = "latest"
+starship = "latest"
+terraform-docs = "latest"
+tmux = "latest"
 usage = "latest"
+zoxide = "latest"
